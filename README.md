@@ -87,9 +87,7 @@
 
 ## 🧠 LeetCode Stats
 
-<p align="center">
-<img src="https://leetcard.jacoblin.cool/aniketyadav22?theme=radical&font=baloo&ext=contest" />
-</p>
+![LeetCode Stats](https://leetcard.jacoblin.cool/aniketyadav22)
 
 ---
 
