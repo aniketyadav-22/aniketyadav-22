@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Banner"/>
+  <img src="assests/banner.png" width="100%" alt="Banner"/>
 </p>
 
 <img align="right" src="https://komarev.com/ghpvc/?username=aniketyadav22&label=Profile%20views&color=0e75b6&style=flat"/>
