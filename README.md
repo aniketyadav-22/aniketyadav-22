@@ -112,4 +112,4 @@
 
 ---
 
-⭐ *“The road to wisdom? — Err and err and err again, but less and less.”*
+⭐ *“Running on caffeine and curiosity, compiling solutions.”*
