@@ -62,7 +62,7 @@
 ## 📈 GitHub Streak
 
 <p align="center">
-<img src="https://streak-stats.demolab.com/?user=aniketyadav22&theme=radical"/>
+<img src="https://streak-stats.demolab.com/?user=aniketyadav-22&theme=radical"/>
 </p>
 
 ---
